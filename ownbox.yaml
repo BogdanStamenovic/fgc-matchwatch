@@ -18,4 +18,3 @@ command:
 dependencies:
   - ffmpeg
   - python
-  - {name: yt-dlp, optional: true}
