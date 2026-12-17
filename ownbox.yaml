@@ -14,3 +14,8 @@ install:
   remove: []
 command:
   linux: .venv/bin/fgc-matchwatch
+
+dependencies:
+  - ffmpeg
+  - python
+  - {name: yt-dlp, optional: true}
